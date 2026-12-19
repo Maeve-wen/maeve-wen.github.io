@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<filter id="neutral" color-interpolation-filters="sRGB">
+  <feComponentTransfer>
+    <feFuncR type="gamma" amplitude="1" exponent="1.045" offset="0"/>
+    <feFuncG type="identity"/>
+    <feFuncB type="gamma" amplitude="1" exponent=".9" offset="0"/>
+  </feComponentTransfer>
+</filter>
+</svg>

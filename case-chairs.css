@@ -1,0 +1,23 @@
+/* Keep mixed A+ formats at their original ratios. Pair like with like. */
+.case-page .case-feature{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(1.25rem,5vw,4.5rem);align-items:center}
+.case-page .feature-copy{max-width:36ch;padding-block:1rem}
+.case-page .feature-copy h3{font-size:clamp(1.35rem,2.8vw,2.25rem);line-height:1.3;margin:.45rem 0 1rem}
+.case-page .feature-copy p:not(.label){color:var(--muted);line-height:1.7}
+.case-page .case-feature img,.case-page .compare-scenes img,.case-page .compare-banners img,.case-page .a-plus-rows img{max-height:none}
+.case-page .compare-banners{margin-top:1.25rem}
+.case-page .a-plus-rows{gap:clamp(.9rem,2.3vw,1.75rem)}
+.case-page .a-plus-details{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:680px){
+ .case-page .case-feature,.case-page .a-plus-details{grid-template-columns:1fr}
+ .case-page .feature-copy{padding-block:0}
+}
+
+/* Preserve full source framing and neutralize only the executive recline image. */
+.case-page .a-plus-rows picture{display:block;width:100%}
+.case-page .a-plus-rows picture img{display:block}
+.case-page .executive-scenes img{max-height:none}
+.case-page #office a[href="/assets/chair-22.webp"] img,
+.case-page #viewer img[src$="/assets/chair-22.webp"]{filter:url("/assets/case-v14/neutral-tone.svg#neutral")}
+
+.case-page .sofa-gallery img{max-height:none}
+@media(max-width:680px){.case-page .sofa-gallery{grid-template-columns:minmax(0,1fr)}}
